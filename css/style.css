@@ -75,4 +75,16 @@ section{
     padding:8px
 }
 
-
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    
+    article {
+        order: -1;
+    }
+    
+    nav {
+        flex-direction: column;
+    }
+}
